@@ -81,3 +81,8 @@ The simulation intentionally simplifies real-world business operations, and cert
 - Java Standard Library
 
 No external dependencies are required.
+
+## License
+The original source code and educational material are licensed
+under the Creative Commons Attribution 4.0 International License
+(CC BY 4.0).
